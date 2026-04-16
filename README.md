@@ -1,4 +1,4 @@
-# Cap 6 – Métodos em Java | Fintech
+Fintech
 
 Atividade prática do Capítulo 6 do curso de Java na FIAP, com foco em **organização de código através de métodos**. O projeto simula um sistema financeiro (Fintech) com módulos de gestão de clientes, contas bancárias, catálogo de produtos/serviços, calculadora financeira e controle de gastos.
 
